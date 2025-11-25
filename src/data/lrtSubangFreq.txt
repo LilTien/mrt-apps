@@ -1,0 +1,15 @@
+Time,Monday - Friday
+0600 - 0700 hrs,7 min
+0700 - 0930 hrs,3 min
+0930 - 1700 hrs,7 min
+1700 - 1930 hrs,3 min
+1930 - 2400 hrs,12 min
+;
+Time,Saturday
+0600 - 2200 hrs,7 min
+2200 - 2400 hrs,10 min
+;
+Time,Sunday & Public Holiday
+1000 - 2200 hrs,7 min
+2200 - 2400 hrs,10 min
+0600 - 1000 hrs,10 min

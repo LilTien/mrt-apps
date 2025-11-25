@@ -1,0 +1,37 @@
+Station Name,Last train towards Putrajaya Sentral,Last train towards Kwasa Damansara,Station Closing Time
+Kwasa Damansara,11:00 pm,,10:55 pm
+Kampung Selamat,11:03 pm,12:26 am,10:55 pm
+Sungai Buloh,11:05 pm,12:24 am,11:00 pm
+Damansara Damai,11:07 pm,12:22 am,11:00 pm
+Sri Damansara Barat,11:10 pm,12:20 am,11:05 pm
+Sri Damansara Sentral,11:12 pm,12:19 am,11:05 pm
+Sri Damansara Timur,11:14 pm,12:16 am,11:10 pm
+Metro Prima,11:17 pm,12:14 am,11:10 pm
+Kepong Baru,11:20 pm,12:12 am,11:15 pm
+Jinjang,11:22 pm,12:10 am,11:15 pm
+Sri Delima,11:25 pm,12:08 am,11:20 pm
+Kampung Batu,11:28 pm,12:06 am,11:20 pm
+Kentomen,11:30 pm,12:04 am,11:25 pm
+Jalan Ipoh,11:31 pm,12:03 am,11:25 pm
+Sentul Barat,11:34 pm,12:00 am,11:30 pm
+Titiwangsa,11:37 pm,11:57 pm,11:30 pm
+Hospital Kuala Lumpur,11:39 pm,11:55 pm,11:30 pm
+Raja Uda,11:40 pm,11:54 pm,11:30 pm
+Ampang Park,11:43 pm,11:51 pm,11:30 pm
+Persiaran KLCC,11:45 pm,11:49 pm,11:30 pm
+Conlay,11:47 pm,11:47 pm,11:30 pm
+Tun Razak Exchange (TRX),11:50 pm,11:44 pm,11:30 pm
+Chan Sow Lin,11:54 pm,11:40 pm,11:30 pm
+Kuchai,11:59 pm,11:35 pm,11:30 pm
+Taman Naga Emas,12:01 am,11:33 am,11:25 pm
+Sungai Besi,12:04 am,11:30 pm,11:25 pm
+Serdang Raya Utara,12:09 am,11:25 pm,11:20 pm
+Serdang Raya Selatan,12:11 am,11:23 pm,11:20 pm
+Serdang Jaya,12:13 am,11:21 pm,11:15 pm
+UPM,12:14 am,11:20 pm,11:15 pm
+Taman Equine,12:17 am,11:17 pm,11:10 pm
+Putra Permai,12:19 am,11:15 pm,11:10 pm
+16 Sierra,12:21 am,11:13 pm,10:05 pm
+Cyberjaya Utara,12:24 am,11:10 pm,11:00 pm
+Cyberjaya City Centre,12:27 am,11:07 pm,11:00 pm
+Putrajaya Sentral,,11:05 pm,11:00 pm

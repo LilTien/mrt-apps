@@ -13,6 +13,8 @@ import Map from '@/components/Maps';
 //import steps
 import Steps from '@/components/Steps';
 
+import DetailSkeleton from '@/components/Skeleton/detailSekeleton';
+
 
 
 function Detail() {
@@ -35,6 +37,7 @@ function Detail() {
     setOriginValue(origin);
     setDestinationValue(dest);
     try{
+      setIsLoading(true);
       const response = await axios.get(`/Api/direction?origin=${filtOrigin}&destination=${filtDest}`);
       if(response){
         setData({
@@ -52,6 +55,8 @@ function Detail() {
     }catch(e){
       console.error("error find location : " , e);
       return;
+    }finally{
+      setIsLoading(false);
     }
     
     
@@ -68,14 +73,13 @@ function Detail() {
     getDirection(originValue, destinationValue);
     setIsShowDetail(false);
     setIsExpand(false);
-    const url = `/Detail?destination=${originValue}&origin=${destinationValue}`;
+    const url = `/Detail?destination=${destinationValue}&origin=${originValue}`;
     router.push(url);
   }
 
   useEffect(() => {
     try{
         getDirection(origin, destination);
-        
         setIsShowDetail(false);
         
     }catch(e){
@@ -95,13 +99,14 @@ function Detail() {
         onSubmit={onSubmit}/>
 
       <Layout>
-        <div className='flex flex-col w-full'>
-
-          {isShowDetail ?
+        <div className='flex flex-col w-full h-screen'>
+          
+          
+          {!isLoading && isShowDetail ?
           
             (
             <div className={`w-full flex flex-col gap-[17px] ${isExpand ? 'mt-[400px]' : 'mt-[180px]'} transition-all duration-500 ease-in-out `}>
-              <h1 className='text-[24px] font-[#d5d5d5] font-[700] '>{originValue} - {destinationValue}</h1>
+              <h1 className='text-[24px] font-[#d5d5d5] font-[700] '>{origin} - {destination}</h1>
               <div className=''>
                 <Map
                   originCoordinate={data.start_location}
@@ -116,6 +121,7 @@ function Detail() {
             )
           :
           (
+            isLoading ? <DetailSkeleton/>:
             <div 
               className={`w-full ${isExpand ? 'mt-[400px]' : 'mt-[180px]'} transition-all duration-500 ease-in-out `}
               onClick={() => setIsShowDetail(true)}>

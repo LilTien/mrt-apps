@@ -1,0 +1,30 @@
+Station Name,Last train towards Kajang,Last train towards  Kwasa Damansara,Station Closing Time
+Kwasa Damansara,11:05 pm,12:11 am,10:55 pm
+Kwasa Sentral,11:07 pm,12:09 am,10:55 pm
+Kota Damansara,11:11 pm,12:05 am,11:05 pm
+Surian,11:13 pm,12:03 am,11:05 pm
+Mutiara Damansara,11:16 pm,12:00 am,11:05 pm
+Bandar Utama,11:18 pm,11:58 pm,11:15 pm
+Taman Tun Dr Ismail,11:21 pm,11:55 pm,11:15 pm
+Phileo Damansara,11:24 pm,11:52 pm,11:15 pm
+Pusat Bandar Damansara,11:27 pm,11:49 pm,11:15 pm
+Semantan,11:30 pm,11:46 pm,11:30 pm
+Muzium Negara,11:34 pm,11:42 pm,11:30 pm
+Pasar Seni,11:36 pm,11:40 pm,11:30 pm
+Merdeka,11:38 pm,11:38 pm,11:30 pm
+Bukit Bintang,11:40 pm,11:36 pm,11:30 pm
+Tun Razak Exchange,11:43 pm,11:34 pm,11:30 pm
+Cochrane,11:44 pm,11:32 pm,11:30 pm
+Maluri,11:46 pm,11:30 pm,11:30 pm
+Taman Pertama,11:49 pm,11:27 pm,11:15 pm
+Taman Midah,11:51 pm,11:25 pm,11:15 pm
+Taman Mutiara,11:53 pm,11:22 pm,11:15 pm
+Taman Connaught,11:56 pm,11:20 pm,11:15 pm
+Taman Suntex,11:59 pm,11:16 pm,11:05 pm
+Sri Raya,12:01 am,11:14 pm,11:05 pm
+Bandar Tun Hussein Onn,12:03 am,11:12 pm,11:05 pm
+Batu 11 Cheras,12:05 am,11:10 pm,11:05 pm
+Bukit Dukung,12:07 am,11:07 pm,10:55 pm
+Sungai Jernih,12:11 am,11:03 pm,10:55 pm
+Stadium Kajang,12:13 am,11:02 pm,10:55 pm
+Kajang,12:15 am,11:00 pm,10:55 pm

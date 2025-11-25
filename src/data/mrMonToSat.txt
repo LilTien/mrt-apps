@@ -1,0 +1,12 @@
+Station,Station Name,Last train (DB) towards Titiwangsa,Last train (UB) towards KL Sentral,Counter Closing Time
+1,KL Sentral,2330H,–,2330H
+2,Tun Sambanthan,2332H,2415H,2350H
+3,Maharajalela,2336H,2412H,2350H
+4,Hang Tuah,2338H,2410H,2350H
+5,Imbi,2340H,2408H,2350H
+6,Bukit Bintang,2342H,2406H,2400H
+7,Raja Chulan,2344H,2404H,2350H
+8,Bukit Nanas,2346H,2402H,2350H
+9,Medan Tuanku,2348H,2400H,2350H
+10,Chow Kit,2350H,2358H,2350H
+11,Titiwangsa,–,2355H,2350H

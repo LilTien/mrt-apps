@@ -1,0 +1,15 @@
+Time,Monday to Friday
+0600 - 0700 hrs,5 - 10 minutes
+,10 - 20 minutes (Non CBD)
+0700 - 0930 hrs,3 minutes
+,6 minutes (Non CBD)
+0930 - 1700 hrs,5 - 10 minutes
+,10 - 20 minutes (Non CBD)
+1700 - 1930 hrs,3 minutes
+,6 minutes (Non CBD)
+1930 - 2400 hrs,5 - 10 minutes
+,10 - 20 minutes (Non CBD)
+;
+Time,Saturday/Sunday/Public Holiday
+0600 - 2400 hrs,5 - 10 minutes
+,10 - 20 minutes (Non CBD)
